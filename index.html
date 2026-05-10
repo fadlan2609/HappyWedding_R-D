@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Undangan Pernikahan Redyta Ayu & Deri Kurniawan Butar-Butar"
+    />
+    <title>The Wedding of Redyta & Deri | Undangan Pernikahan</title>
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+      <div class="loader-ring"></div>
+      <div class="loader-flower">💕</div>
+      <p class="loader-text">Redyta & Deri</p>
+    </div>
+
+    <!-- Music Control Button -->
+    <button
+      id="music-toggle"
+      class="music-float-btn"
+      aria-label="Putar atau jeda musik"
+    >
+      <i class="fas fa-music"></i>
+      <span class="music-pulse"></span>
+    </button>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Header Navigation -->
+    <nav class="header-nav" id="header-nav">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h3>R<span>&</span>D</h3>
+        </div>
+        <div class="nav-menu">
+          <button class="nav-link active" data-section="home">Home</button>
+          <button class="nav-link" data-section="info">Info</button>
+          <button class="nav-link" data-section="story">Story</button>
+          <button class="nav-link" data-section="acara">Acara</button>
+
+          <button class="nav-link" data-section="rsvp">RSVP</button>
+          <button class="nav-link" data-section="gifts">Gifts</button>
+        </div>
+        <div class="nav-guest">
+          <i class="fas fa-user-circle"></i>
+          <span id="nav-guest-name">Tamu</span>
+        </div>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Buka menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <button
+        class="mobile-menu-close"
+        id="mobile-menu-close"
+        aria-label="Tutup menu"
+      >
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="mobile-menu-links">
+        <button class="mobile-nav-link active" data-section="home">Home</button>
+        <button class="mobile-nav-link" data-section="info">Info</button>
+        <button class="mobile-nav-link" data-section="story">Story</button>
+        <button class="mobile-nav-link" data-section="acara">Acara</button>
+
+        <button class="mobile-nav-link" data-section="rsvp">RSVP</button>
+        <button class="mobile-nav-link" data-section="gifts">Gifts</button>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content">
+      <!-- HOME Section -->
+      <section id="home" class="section full-screen">
+        <div class="home-bg"></div>
+        <div class="home-overlay"></div>
+        <div class="floating-petals"></div>
+        <div class="home-content" data-aos="fade-up" data-aos-duration="1500">
+          <div class="ornament-top">
+            <svg class="ornament-svg" viewBox="0 0 100 30">
+              <path
+                d="M10,15 Q25,5 40,15 Q55,25 70,15 Q85,5 100,15"
+                stroke="rgba(255,215,0,0.6)"
+                fill="none"
+                stroke-width="1.5"
+              />
+              <circle cx="50" cy="15" r="3" fill="rgba(255,215,0,0.8)" />
+            </svg>
+          </div>
+          <span class="wedding-subtitle">The Wedding of</span>
+          <h1 class="wedding-title">Redyta <span class="amp">&</span> Deri</h1>
+          <div class="countdown-box" id="countdown">
+            <div class="time-card">
+              <span id="days">00</span>
+              <small>Hari</small>
+            </div>
+            <div class="time-card">
+              <span id="hours">00</span>
+              <small>Jam</small>
+            </div>
+            <div class="time-card">
+              <span id="minutes">00</span>
+              <small>Menit</small>
+            </div>
+            <div class="time-card">
+              <span id="seconds">00</span>
+              <small>Detik</small>
+            </div>
+          </div>
+          <div class="guest-name-wrapper">
+            <p class="kepada">Kepada Yth.</p>
+            <p class="guest-name" id="home-guest-name">Tamu Undangan</p>
+          </div>
+          <button
+            class="scroll-down-btn"
+            id="scroll-down-btn"
+            aria-label="Gulir ke bawah"
+          >
+            <i class="fas fa-chevron-down"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- INFO Section -->
+      <section id="info" class="section full-screen">
+        <div class="floating-hearts" id="floating-hearts"></div>
+        <div class="section-container">
+          <h2 class="section-title" data-aos="fade-up">
+            <i class="fas fa-heart"></i> Tentang Mempelai
+          </h2>
+          <div class="couple-wrapper">
+            <!-- Mempelai Wanita -->
+            <div
+              class="couple-card"
+              data-aos="flip-left"
+              data-aos-duration="1000"
+            >
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="portrait-frame">
+                    <img
+                      src="assets/info/wanita.png"
+                      alt="Redyta Ayu - Mempelai Wanita"
+                      style="object-position: 50% 20%"
+                    />
+                    <div class="frame-border"></div>
+                  </div>
+                  <h3>Redyta Ayu</h3>
+                  <p class="card-subtitle">Mempelai Wanita</p>
+                  <div class="parent-front">
+                    <i class="fas fa-heart"></i>
+                    <p class="parent-name">Putri dari</p>
+                    <p class="parent-name-detail">Dedy Iskandar & Suryani</p>
+                  </div>
+                </div>
+                <div class="card-back">
+                  <i class="fas fa-heart"></i>
+                  <h4>Putri dari</h4>
+                  <p>
+                    <strong>Dedy Iskandar</strong><br />
+                    & <br />
+                    <strong>Suryani</strong>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="love-icon-desktop">
+              <i class="fas fa-heart animated-love"></i>
+            </div>
+
+            <!-- Mempelai Pria -->
+            <div
+              class="couple-card"
+              data-aos="flip-right"
+              data-aos-duration="1000"
+              data-aos-delay="200"
+            >
+              <div class="card-inner">
+                <div class="card-front">
+                  <div class="portrait-frame">
+                    <img
+                      src="assets/info/pria.png"
+                      alt="Deri Kurniawan Butar-Butar - Mempelai Pria"
+                      style="object-position: 50% 20%"
+                    />
+                    <div class="frame-border"></div>
+                  </div>
+                  <h3>Deri Kurniawan<br />Butar-Butar</h3>
+                  <p class="card-subtitle">Mempelai Pria</p>
+                  <div class="parent-front">
+                    <i class="fas fa-heart"></i>
+                    <p class="parent-name">Putra dari</p>
+                    <p class="parent-name-detail">
+                      Alm. Pantas Raya Butar-Butar & Eni
+                    </p>
+                  </div>
+                </div>
+                <div class="card-back">
+                  <i class="fas fa-heart"></i>
+                  <h4>Putra dari</h4>
+                  <p>
+                    <strong>Alm. Pantas Raya Butar-Butar</strong><br />
+                    & <br />
+                    <strong>Eni</strong>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="scroll-down-btn-small" aria-label="Gulir ke bawah">
+          <i class="fas fa-chevron-down"></i>
+        </button>
+      </section>
+
+      <!-- STORY Section -->
+      <section id="story" class="section full-screen">
+        <div class="section-container">
+          <h2 class="section-title" data-aos="fade-up">
+            <i class="fas fa-book-open"></i> Perjalanan Cinta
+          </h2>
+          <div class="timeline-container">
+            <div class="timeline-item" data-aos="fade-right">
+              <div class="timeline-icon">
+                <i class="fas fa-comment-dots"></i>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-year">2020</div>
+                <h3>Awal Perkenalan</h3>
+                <p>
+                  Awal perkenalan kami bermula dari DM di Instagram, saling
+                  bertukar pesan dan memulai komunikasi. Meskipun sempat
+                  berhenti beberapa saat, takdir menyimpan cerita indah untuk
+                  kami.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item" data-aos="fade-left">
+              <div class="timeline-icon">
+                <i class="fas fa-heart"></i>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-year">2020</div>
+                <h3>Menjalin Hubungan</h3>
+                <p>
+                  Berawal dari membalas story WhatsApp, komunikasi demi
+                  komunikasi, hingga akhirnya kami memutuskan untuk menjalin
+                  hubungan yang serius.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item" data-aos="fade-right">
+              <div class="timeline-icon">
+                <i class="fas fa-diamond"></i>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-year">2024</div>
+                <h3>Lamaran</h3>
+                <p>
+                  kami melangsungkan acara lamaran sebagai langkah serius menuju
+                  ibadah terpanjang. Kado terindah di hari spesial dalam
+                  hidupku.
+                </p>
+              </div>
+            </div>
+
+            <div class="timeline-item" data-aos="fade-left">
+              <div class="timeline-icon">
+                <i class="fas fa-ring"></i>
+              </div>
+              <div class="timeline-content">
+                <div class="timeline-year">2026</div>
+                <h3>Pernikahan</h3>
+                <p>
+                  Bukan karena bertemu lalu berjodoh, tapi karena berjodohlah
+                  maka kami dipertemukan. Hari ini bukan hanya awal lembaran
+                  baru, tetapi juga peneguh cinta yang ingin kami jaga selamanya
+                  dalam ikatan pernikahan.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="scroll-down-btn-small" aria-label="Gulir ke bawah">
+          <i class="fas fa-chevron-down"></i>
+        </button>
+      </section>
+
+      <!-- ACARA Section -->
+      <section id="acara" class="section full-screen">
+        <div class="section-container">
+          <h2 class="section-title" data-aos="fade-up">
+            <i class="fas fa-calendar-alt"></i> Akad & Resepsi
+          </h2>
+          <div class="acara-glass-container">
+            <div
+              class="acara-glass-card"
+              data-aos="zoom-in"
+              data-aos-duration="800"
+            >
+              <div class="glass-icon">
+                <i class="fas fa-ring"></i>
+              </div>
+              <h3>Akad Nikah</h3>
+              <div class="glass-info">
+                <p><i class="fas fa-calendar-day"></i> Jumat, 22 Mei 2026</p>
+                <p><i class="fas fa-clock"></i> 16.00 WIB - Selesai</p>
+                <p>
+                  <i class="fas fa-map-marker-alt"></i> Jl. Cahaya GG Simalungun
+                  No. 7B, Pematangsiantar
+                </p>
+              </div>
+              <a
+                href="https://maps.app.goo.gl/2NrLiRw534Ke5KZJ6"
+                target="_blank"
+                rel="noopener"
+                class="glass-btn"
+              >
+                <i class="fas fa-directions"></i> Buka Maps
+              </a>
+            </div>
+
+            <div
+              class="acara-glass-card"
+              data-aos="zoom-in"
+              data-aos-duration="800"
+              data-aos-delay="200"
+            >
+              <div class="glass-icon">
+                <i class="fas fa-champagne-glasses"></i>
+              </div>
+              <h3>Resepsi</h3>
+              <div class="glass-info">
+                <p><i class="fas fa-calendar-day"></i> Sabtu, 23 Mei 2026</p>
+                <p><i class="fas fa-clock"></i> 09.00 WIB - Selesai</p>
+                <p>
+                  <i class="fas fa-map-marker-alt"></i> Jl. Cahaya GG Simalungun
+                  No. 7B, Pematangsiantar
+                </p>
+              </div>
+              <a
+                href="https://maps.app.goo.gl/2NrLiRw534Ke5KZJ6"
+                target="_blank"
+                rel="noopener"
+                class="glass-btn"
+              >
+                <i class="fas fa-directions"></i> Buka Maps
+              </a>
+            </div>
+          </div>
+        </div>
+        <button class="scroll-down-btn-small" aria-label="Gulir ke bawah">
+          <i class="fas fa-chevron-down"></i>
+        </button>
+      </section>
+
+      <!-- RSVP Section -->
+      <section id="rsvp" class="section full-screen">
+        <div class="section-container">
+          <h2 class="section-title" data-aos="fade-up">
+            <i class="fas fa-envelope-open-text"></i> Konfirmasi Kehadiran
+          </h2>
+          <div class="rsvp-wrapper">
+            <div class="rsvp-card-glass" data-aos="fade-right">
+              <form id="rsvp-form">
+                <div class="input-group-glass">
+                  <i class="fas fa-user"></i>
+                  <input
+                    type="text"
+                    id="rsvp-name"
+                    placeholder="Nama Lengkap"
+                    required
+                  />
+                </div>
+                <div class="input-group-glass">
+                  <i class="fas fa-calendar-check"></i>
+                  <select
+                    id="rsvp-status"
+                    aria-label="Status kehadiran"
+                    required
+                  >
+                    <option value="">Status Kehadiran</option>
+                    <option value="Hadir">✅ Hadir</option>
+                    <option value="Tidak Hadir">❌ Tidak Hadir</option>
+                  </select>
+                </div>
+                <div class="input-group-glass">
+                  <i class="fas fa-users"></i>
+                  <input
+                    type="number"
+                    id="rsvp-guests"
+                    placeholder="Jumlah Tamu"
+                    min="1"
+                    max="10"
+                  />
+                </div>
+                <div class="input-group-glass">
+                  <i class="fas fa-comment"></i>
+                  <textarea
+                    id="rsvp-message"
+                    placeholder="Ucapan & Doa (Opsional)"
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn-submit-glass">
+                  <i class="fas fa-paper-plane"></i> Kirim Konfirmasi
+                </button>
+              </form>
+              <div id="rsvp-status-message" class="rsvp-message"></div>
+            </div>
+
+            <div class="rsvp-data-glass" data-aos="fade-left">
+              <h4><i class="fas fa-list"></i> Data Konfirmasi Kehadiran</h4>
+              <div class="table-wrapper">
+                <table id="rsvp-table">
+                  <thead>
+                    <tr>
+                      <th>Nama Tamu</th>
+                      <th>Status</th>
+                      <th>Jumlah</th>
+                      <th>Ucapan</th>
+                    </tr>
+                  </thead>
+                  <tbody id="rsvp-table-body">
+                    <tr>
+                      <td colspan="4" class="rsvp-loading">Memuat data...</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="scroll-down-btn-small" aria-label="Gulir ke bawah">
+          <i class="fas fa-chevron-down"></i>
+        </button>
+      </section>
+
+      <!-- GIFTS Section -->
+      <section id="gifts" class="section full-screen">
+        <div class="section-container">
+          <h2 class="section-title" data-aos="fade-up">
+            <i class="fas fa-gift"></i> Kirim Hadiah & Doa
+          </h2>
+          <div class="gift-glass-card" data-aos="flip-up">
+            <div class="gift-icon-glass">
+              <i class="fas fa-hand-holding-heart"></i>
+            </div>
+            <h3>Redyta Ayu & Deri Kurniawan Butar-Butar</h3>
+            <div class="bank-glass">
+              <i class="fas fa-university"></i>
+              <div class="bank-info-glass">
+                <p class="bank-name-glass">Bank BRI</p>
+                <p class="bank-number-glass">0113 0110 2888 507</p>
+                <p class="bank-owner">Redyta Ayu</p>
+              </div>
+            </div>
+            <div class="bank-glass">
+              <i class="fas fa-university"></i>
+              <div class="bank-info-glass">
+                <p class="bank-name-glass">DANA</p>
+                <p class="bank-number-glass">085763416640</p>
+                <p class="bank-owner">Redyta Ayu</p>
+              </div>
+            </div>
+            <div class="doa-glass">
+              <i class="fas fa-quote-left"></i>
+              <p>
+                "Semoga Allah SWT membalas kebaikan dan kemurahan hati
+                Bapak/Ibu/Saudara/i. Semoga dilancarkan segala urusan,
+                dilimpahkan keberkahan, kebahagiaan dunia dan akhirat."
+              </p>
+            </div>
+            <div class="quran-glass">
+              <i class="fas fa-quran"></i>
+              <p class="quran-arab">
+                وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا
+                لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
+              </p>
+              <p class="quran-arti">
+                "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan
+                untukmu pasangan dari jenismu sendiri, agar kamu cenderung dan
+                merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa
+                kasih dan sayang."
+              </p>
+              <span>— QS. Ar-Rum: 21</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Copyright -->
+    <footer class="footer-copyright">
+      <p>© 2026 | The Wedding of Redyta & Deri. All rights reserved.</p>
+      <p class="made-with-love">
+        Made with <i class="fas fa-heart"></i> for Redyta & Deri
+      </p>
+    </footer>
+
+    <audio id="bgm" loop preload="auto">
+      <source src="assets/audio/musik.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
